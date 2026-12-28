@@ -5,7 +5,7 @@
 3. No direct change on `main`: everything goes through a Pull Request.
 4. The Pull Request description contains `Closes #<number>`.
 5. The reviewer reads the code, runs it and writes what was checked.
-6. The developer merges after approval.
+6. The developer merges after approval, once the automatic checks are green.
 7. No password, token or Bloomberg credential in the repository.
 
 ## Commit messages
