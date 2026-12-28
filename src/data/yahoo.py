@@ -36,4 +36,3 @@ if __name__ == "__main__":
             f"{ASSETS[column]['name']}: {len(closes)} days, "
             f"last close {closes.iloc[-1]:.2f} on {closes.index[-1]:%Y-%m-%d}"
         )
-
