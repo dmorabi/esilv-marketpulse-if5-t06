@@ -6,6 +6,10 @@ Final project for the MESIFI472326 course (Python, Git, Linux), ESILV A4.
 
 MarketPulse collects daily prices for two instruments and one benchmark, aligns the three series on the same dates and compares their performance in a web dashboard.
 
+## Project scope
+
+The question, the market choices, the assumptions and the backlog are in [docs/PROJECT_SCOPE.md](docs/PROJECT_SCOPE.md).
+
 ## Team
 
 Roles are described in [TEAM.md](TEAM.md) and working rules in [CONTRIBUTING.md](CONTRIBUTING.md).
