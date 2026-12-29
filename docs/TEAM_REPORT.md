@@ -33,7 +33,7 @@ Both stocks underperformed the index, and Nvidia was the further from it. These 
 | #9 | Three-series chart | @Gaspou22300 | @dmorabi | #21 |
 | #10 | Interactive dashboard | @lina-042 | @lina-042 | #22 |
 | #11 | Installation from scratch | @dmorabi | @manongay | #23 |
-| #12 | Final version | @dmorabi | @mbennas11 | #24 |
+| #12 | Final version | @dmorabi | @Gaspou22300 | #24 |
 
 For task 10, @lina-042 wrote the code, and @dmorabi tested it and opened the Pull Request.
 
