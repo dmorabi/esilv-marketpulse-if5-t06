@@ -73,7 +73,7 @@ A clear message replaces the page content if data is unavailable, and a warning 
 | #9 | Three-series chart | @Gaspou22300 | @dmorabi |
 | #10 | Interactive dashboard | @lina-042 | @lina-042 |
 | #11 | Installation from scratch | @dmorabi | @manongay |
-| #12 | Final version | @dmorabi | @mbennas11 |
+| #12 | Final version | @dmorabi | @Gaspou22300 |
 
 The table shows who did and approved each task. Some tasks changed hands during the project, see the [team report](TEAM_REPORT.md).
 
