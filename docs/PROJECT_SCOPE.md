@@ -63,17 +63,19 @@ A clear message replaces the page content if data is unavailable, and a warning 
 | Issue | Task | Developer | Reviewer |
 | --- | --- | --- | --- |
 | #1 | Repository rules and project base | @dmorabi | @mbennas11 |
-| #2 | Offline sample | @Gaspou22300 | @manongay |
-| #3 | Analytics for three series | @lina-042 | @mbennas11 |
-| #4 | Yahoo Finance prices | @mbennas11 | @lina-042 |
-| #5 | Terminal comparison | @AuraPrisme2806 | @Gaspou22300 |
+| #2 | Offline sample | @dmorabi | @manongay |
+| #3 | Analytics for three series | @dmorabi | @manongay |
+| #4 | Yahoo Finance prices | @mbennas11 | @manongay |
+| #5 | Terminal comparison | @AuraPrisme2806 | @dmorabi |
 | #6 | Project scope | @manongay | @dmorabi |
-| #7 | Automatic checks (CI) | @manongay | @AuraPrisme2806 |
-| #8 | Shared snapshot and data errors | @mbennas11 | @lina-042 |
-| #9 | Three-series chart | @lina-042 | @manongay |
-| #10 | Interactive dashboard | @Gaspou22300 | @dmorabi |
-| #11 | Installation from scratch | @AuraPrisme2806 | @Gaspou22300 |
-| #12 | Final version | @dmorabi | @AuraPrisme2806 |
+| #7 | Automatic checks (CI) | @manongay | @dmorabi |
+| #8 | Shared snapshot and data errors | @dmorabi | @AuraPrisme2806 |
+| #9 | Three-series chart | @Gaspou22300 | @dmorabi |
+| #10 | Interactive dashboard | @lina-042 | @lina-042 |
+| #11 | Installation from scratch | @dmorabi | @manongay |
+| #12 | Final version | @dmorabi | @Gaspou22300 |
+
+The table shows who did and approved each task. Some tasks changed hands during the project, see the [team report](TEAM_REPORT.md).
 
 The acceptance criteria are written in each Issue.
 
